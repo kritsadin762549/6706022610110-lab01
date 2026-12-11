@@ -14,11 +14,17 @@ main {
   border-radius: 12px;
 }
 
-/* CP4 รอบที่สอง: ลองเปลี่ยนสีของหัวข้อ เช่น #c2410c */
+/* CP4 รอบที่สอง: เปลี่ยนสีของหัวข้อ */
 h1 {
-  color: #1f4e8c;
+  color: #0f766e;
+}
+
+h2 {
+  margin-top: 20px;
+  margin-bottom: 8px;
+  font-size: 1.1rem;
 }
 
 li {
-  padding: 4px 0;
+  padding: 8px 0;
 }
